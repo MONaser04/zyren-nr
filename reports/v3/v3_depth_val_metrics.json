@@ -1,0 +1,94 @@
+{
+  "base_preset": "v3_c32_960",
+  "warm_start_ckpt": "zyren_v2_multiscale_best.pt",
+  "best_epoch": 24,
+  "best_score": -0.18471670708367666,
+  "v3_val_count": 67,
+  "v2_val_count": 40,
+  "tiers": {
+    "balanced": {
+      "preset": "v3_c32_640",
+      "input_shape": [
+        1,
+        4,
+        352,
+        640
+      ],
+      "mean_psnr": 28.88,
+      "mean_ssim": 0.9039,
+      "mean_lpips": 0.15606,
+      "mean_dists": 0.10172,
+      "mean_mu_law": 0.03575,
+      "zero_depth_fallback_psnr": 28.731,
+      "zero_depth_fallback_dists": 0.10695,
+      "v2_nohud_replay_psnr": 31.774,
+      "v2_nohud_replay_lpips": 0.11626,
+      "v2_nohud_replay_dists": 0.0781,
+      "fuse_max_diff": 8.642673492431641e-07,
+      "onnx_bytes": 7718974
+    },
+    "high": {
+      "preset": "v3_c32_768",
+      "input_shape": [
+        1,
+        4,
+        448,
+        768
+      ],
+      "mean_psnr": 29.06,
+      "mean_ssim": 0.9089,
+      "mean_lpips": 0.14563,
+      "mean_dists": 0.09727,
+      "mean_mu_law": 0.03494,
+      "zero_depth_fallback_psnr": 28.887,
+      "zero_depth_fallback_dists": 0.10301,
+      "v2_nohud_replay_psnr": 31.923,
+      "v2_nohud_replay_lpips": 0.11018,
+      "v2_nohud_replay_dists": 0.07604,
+      "fuse_max_diff": 1.0132789611816406e-06,
+      "onnx_bytes": 7718974
+    },
+    "ultra": {
+      "preset": "v3_c32_960",
+      "input_shape": [
+        1,
+        4,
+        544,
+        960
+      ],
+      "mean_psnr": 29.143,
+      "mean_ssim": 0.9124,
+      "mean_lpips": 0.13833,
+      "mean_dists": 0.09335,
+      "mean_mu_law": 0.03449,
+      "zero_depth_fallback_psnr": 28.958,
+      "zero_depth_fallback_dists": 0.09928,
+      "v2_nohud_replay_psnr": 31.927,
+      "v2_nohud_replay_lpips": 0.10715,
+      "v2_nohud_replay_dists": 0.07571,
+      "fuse_max_diff": 1.341104507446289e-06,
+      "onnx_bytes": 7718974
+    },
+    "extreme": {
+      "preset": "v3_c32_1280",
+      "input_shape": [
+        1,
+        4,
+        736,
+        1280
+      ],
+      "mean_psnr": 29.128,
+      "mean_ssim": 0.9146,
+      "mean_lpips": 0.13537,
+      "mean_dists": 0.09336,
+      "mean_mu_law": 0.03452,
+      "zero_depth_fallback_psnr": 28.908,
+      "zero_depth_fallback_dists": 0.09991,
+      "v2_nohud_replay_psnr": 31.801,
+      "v2_nohud_replay_lpips": 0.10957,
+      "v2_nohud_replay_dists": 0.07985,
+      "fuse_max_diff": 1.6093254089355469e-06,
+      "onnx_bytes": 7718974
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "preset": "rich_c40",
+  "best_epoch": 36,
+  "val_count": 266,
+  "mean_psnr": 33.45,
+  "mean_ssim": 0.9477,
+  "mean_lpips": 0.10812
+}

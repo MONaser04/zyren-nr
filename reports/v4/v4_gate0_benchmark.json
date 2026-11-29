@@ -1,0 +1,122 @@
+{
+  "gpu": "NVIDIA GeForce GTX 1650",
+  "smi": {
+    "sm_clock_mhz": 1785.0,
+    "temp_c": 60.3,
+    "power_w": 18.33,
+    "memory_used_mib": 291.0
+  },
+  "results": [
+    {
+      "preset": "v4_balanced",
+      "input_hw": [
+        352,
+        640
+      ],
+      "deploy_params": 6743344,
+      "build_sec": 81.79,
+      "mean_ms": 5.797,
+      "p95_ms": 5.878,
+      "graph_mean_ms": 5.717,
+      "graph_p95_ms": 5.765,
+      "max_mean_ms": 5.9,
+      "trt_vram_mb": 15.81,
+      "max_vram_mb": 130.0,
+      "parity_fp16_max_diff": 0.00017,
+      "normal_nans": 0,
+      "stress_x10_nans": 0,
+      "cuda_graph_captured": true,
+      "cuda_graph_nans": 0,
+      "passed": true
+    },
+    {
+      "preset": "v4_high",
+      "input_hw": [
+        448,
+        768
+      ],
+      "deploy_params": 6743344,
+      "build_sec": 79.58,
+      "mean_ms": 7.596,
+      "p95_ms": 7.696,
+      "graph_mean_ms": 7.506,
+      "graph_p95_ms": 7.747,
+      "max_mean_ms": 8.2,
+      "trt_vram_mb": 24.96,
+      "max_vram_mb": 130.0,
+      "parity_fp16_max_diff": 0.00017,
+      "normal_nans": 0,
+      "stress_x10_nans": 0,
+      "cuda_graph_captured": true,
+      "cuda_graph_nans": 0,
+      "passed": true
+    },
+    {
+      "preset": "v4_high_geosft",
+      "input_hw": [
+        448,
+        768
+      ],
+      "deploy_params": 6749040,
+      "build_sec": 82.58,
+      "mean_ms": 7.763,
+      "p95_ms": 7.904,
+      "graph_mean_ms": 7.68,
+      "graph_p95_ms": 7.893,
+      "max_mean_ms": 8.4,
+      "trt_vram_mb": 29.06,
+      "max_vram_mb": 130.0,
+      "parity_fp16_max_diff": 0.00018,
+      "normal_nans": 0,
+      "stress_x10_nans": 0,
+      "cuda_graph_captured": true,
+      "cuda_graph_nans": 0,
+      "passed": true
+    },
+    {
+      "preset": "v4_ultra",
+      "input_hw": [
+        544,
+        960
+      ],
+      "deploy_params": 6743344,
+      "build_sec": 89.57,
+      "mean_ms": 11.708,
+      "p95_ms": 11.846,
+      "graph_mean_ms": 11.627,
+      "graph_p95_ms": 11.831,
+      "max_mean_ms": 12.6,
+      "trt_vram_mb": 41.56,
+      "max_vram_mb": 130.0,
+      "parity_fp16_max_diff": 0.00018,
+      "normal_nans": 0,
+      "stress_x10_nans": 0,
+      "cuda_graph_captured": true,
+      "cuda_graph_nans": 0,
+      "passed": true
+    },
+    {
+      "preset": "v4_extreme",
+      "input_hw": [
+        736,
+        1280
+      ],
+      "deploy_params": 6743344,
+      "build_sec": 130.1,
+      "mean_ms": 20.407,
+      "p95_ms": 20.569,
+      "graph_mean_ms": 20.328,
+      "graph_p95_ms": 20.535,
+      "max_mean_ms": 22.5,
+      "trt_vram_mb": 97.99,
+      "max_vram_mb": 225.0,
+      "parity_fp16_max_diff": 0.00019,
+      "normal_nans": 0,
+      "stress_x10_nans": 0,
+      "cuda_graph_captured": true,
+      "cuda_graph_nans": 0,
+      "passed": true
+    }
+  ],
+  "all_passed": true
+}

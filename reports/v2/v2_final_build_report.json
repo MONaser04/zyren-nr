@@ -1,0 +1,464 @@
+{
+  "downloaded_artifacts": {},
+  "val_metrics": {
+    "base_preset": "v2_c32_960",
+    "best_epoch": 47,
+    "best_score": -0.2470740004820763,
+    "val_count": 266,
+    "tiers": {
+      "balanced": {
+        "preset": "v2_c32_640",
+        "input_hw": [
+          352,
+          640
+        ],
+        "mean_psnr": 33.185,
+        "mean_ssim": 0.9467,
+        "mean_lpips": 0.10986,
+        "mean_dists": 0.08014,
+        "mean_mu_law": 0.02693,
+        "dark_mae_255": 1.719,
+        "fuse_max_diff": 8.344650268554688e-07,
+        "onnx_bytes": 7716670
+      },
+      "high": {
+        "preset": "v2_c32_768",
+        "input_hw": [
+          448,
+          768
+        ],
+        "mean_psnr": 33.018,
+        "mean_ssim": 0.946,
+        "mean_lpips": 0.10714,
+        "mean_dists": 0.07926,
+        "mean_mu_law": 0.02744,
+        "dark_mae_255": 1.82,
+        "fuse_max_diff": 7.301568984985352e-07,
+        "onnx_bytes": 7716670
+      },
+      "ultra": {
+        "preset": "v2_c32_960",
+        "input_hw": [
+          544,
+          960
+        ],
+        "mean_psnr": 32.955,
+        "mean_ssim": 0.946,
+        "mean_lpips": 0.10365,
+        "mean_dists": 0.07806,
+        "mean_mu_law": 0.02769,
+        "dark_mae_255": 1.868,
+        "fuse_max_diff": 1.0132789611816406e-06,
+        "onnx_bytes": 7716670
+      },
+      "extreme": {
+        "preset": "v2_c32_1280",
+        "input_hw": [
+          736,
+          1280
+        ],
+        "mean_psnr": 33.108,
+        "mean_ssim": 0.9471,
+        "mean_lpips": 0.10149,
+        "mean_dists": 0.07833,
+        "mean_mu_law": 0.02762,
+        "dark_mae_255": 1.854,
+        "fuse_max_diff": 1.1026859283447266e-06,
+        "onnx_bytes": 7716670
+      }
+    }
+  },
+  "trt_builds": {
+    "balanced": {
+      "onnx_path": "weights\\zyren_v2_balanced.onnx",
+      "engine_path": "weights\\zyren_v2_balanced_fp16.engine",
+      "fp16": true,
+      "build_seconds": 85.39,
+      "engine_file_mb": 45.335,
+      "trt_device_mem_mb": 19.847,
+      "preset": "v2_c32_640",
+      "input_hw": [
+        352,
+        640
+      ]
+    },
+    "high": {
+      "onnx_path": "weights\\zyren_v2_high.onnx",
+      "engine_path": "weights\\zyren_v2_high_fp16.engine",
+      "fp16": true,
+      "build_seconds": 97.27,
+      "engine_file_mb": 62.717,
+      "trt_device_mem_mb": 30.844,
+      "preset": "v2_c32_768",
+      "input_hw": [
+        448,
+        768
+      ]
+    },
+    "ultra": {
+      "onnx_path": "weights\\zyren_v2_ultra.onnx",
+      "engine_path": "weights\\zyren_v2_ultra_fp16.engine",
+      "fp16": true,
+      "build_seconds": 118.92,
+      "engine_file_mb": 89.907,
+      "trt_device_mem_mb": 46.008,
+      "preset": "v2_c32_960",
+      "input_hw": [
+        544,
+        960
+      ]
+    },
+    "extreme": {
+      "onnx_path": "weights\\zyren_v2_extreme.onnx",
+      "engine_path": "weights\\zyren_v2_extreme_fp16.engine",
+      "fp16": true,
+      "build_seconds": 169.38,
+      "engine_file_mb": 154.384,
+      "trt_device_mem_mb": 84.453,
+      "preset": "v2_c32_1280",
+      "input_hw": [
+        736,
+        1280
+      ]
+    }
+  },
+  "trained_pytorch_trt_parity": {
+    "preset": "v2_c32_768",
+    "checkpoint": "weights\\zyren_v2_multiscale_best.pt",
+    "fuse_max_diff": 2.8014183044433594e-06,
+    "images": {
+      "day": {
+        "lut3d_atlas": {
+          "mae": 7.8e-05,
+          "max_abs": 0.000399
+        },
+        "bilateral_grid": {
+          "mae": 0.000292,
+          "max_abs": 0.007279
+        },
+        "residual_hi": {
+          "mae": 9.9e-05,
+          "max_abs": 0.002026
+        }
+      },
+      "night": {
+        "lut3d_atlas": {
+          "mae": 7.7e-05,
+          "max_abs": 0.000303
+        },
+        "bilateral_grid": {
+          "mae": 0.00019,
+          "max_abs": 0.004042
+        },
+        "residual_hi": {
+          "mae": 1.7e-05,
+          "max_abs": 0.001317
+        }
+      }
+    },
+    "passed": true
+  },
+  "tier_inference_checks": {
+    "balanced": {
+      "day_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "night_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "passed": true
+    },
+    "high": {
+      "day_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "night_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "passed": true
+    },
+    "ultra": {
+      "day_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "night_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "passed": true
+    },
+    "extreme": {
+      "day_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "night_nans": {
+        "lut3d_atlas": 0,
+        "bilateral_grid": 0,
+        "residual_hi": 0
+      },
+      "passed": true
+    }
+  },
+  "night_black_floor_comparison": {
+    "original": {
+      "rgb_p1": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "rgb_p5": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "rgb_mean": [
+        9.65,
+        9.022,
+        10.533
+      ],
+      "luma_p1": 0.497,
+      "luma_p5": 1.0
+    },
+    "v1_performance": {
+      "rgb_p1": [
+        4.363,
+        2.379,
+        3.641
+      ],
+      "rgb_p5": [
+        5.261,
+        3.099,
+        4.372
+      ],
+      "rgb_mean": [
+        11.189,
+        9.021,
+        11.311
+      ],
+      "luma_p1": 3.196,
+      "luma_p5": 3.738
+    },
+    "v2_balanced": {
+      "rgb_p1": [
+        4.75,
+        3.064,
+        2.967
+      ],
+      "rgb_p5": [
+        5.465,
+        3.759,
+        3.675
+      ],
+      "rgb_mean": [
+        11.003,
+        9.592,
+        10.799
+      ],
+      "luma_p1": 3.67,
+      "luma_p5": 4.184
+    },
+    "v2_high": {
+      "rgb_p1": [
+        5.082,
+        3.304,
+        2.933
+      ],
+      "rgb_p5": [
+        5.943,
+        3.968,
+        3.685
+      ],
+      "rgb_mean": [
+        11.559,
+        9.941,
+        11.062
+      ],
+      "luma_p1": 3.907,
+      "luma_p5": 4.435
+    },
+    "v2_ultra": {
+      "rgb_p1": [
+        5.364,
+        3.357,
+        2.857
+      ],
+      "rgb_p5": [
+        6.255,
+        4.037,
+        3.662
+      ],
+      "rgb_mean": [
+        12.075,
+        10.062,
+        11.023
+      ],
+      "luma_p1": 4.007,
+      "luma_p5": 4.56
+    },
+    "v2_extreme": {
+      "rgb_p1": [
+        5.409,
+        3.201,
+        2.879
+      ],
+      "rgb_p5": [
+        6.256,
+        3.898,
+        3.681
+      ],
+      "rgb_mean": [
+        12.273,
+        9.973,
+        11.042
+      ],
+      "luma_p1": 3.894,
+      "luma_p5": 4.463
+    }
+  },
+  "d3d11_interop_results": {
+    "v1_performance": {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "arch": "v1",
+      "input_w": 480,
+      "input_h": 272,
+      "interop_mode": "cudaGraphicsD3D11RegisterResource",
+      "using_fence": false,
+      "batched_iterations": 200,
+      "batched_mean_ms": 4.55,
+      "sync_iterations": 100,
+      "sync_mean_ms": 4.9169,
+      "sync_p50_ms": 4.9102,
+      "sync_p99_ms": 5.2693,
+      "mean_trt_ms": 3.9843,
+      "interop_overhead_ms": 0.5657,
+      "lut_nans": 0,
+      "lut_abs_mean": 0.0,
+      "lut_abs_max": 0.0,
+      "grid_nans": 0,
+      "grid_abs_mean": 0.3921,
+      "grid_abs_max": 4.5859,
+      "res_nans": 0,
+      "res_abs_mean": 0.275,
+      "res_abs_max": 1.0,
+      "passed": true
+    },
+    "v2_balanced": {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "arch": "v2",
+      "input_w": 640,
+      "input_h": 352,
+      "interop_mode": "cudaGraphicsD3D11RegisterResource",
+      "using_fence": false,
+      "batched_iterations": 200,
+      "batched_mean_ms": 4.0727,
+      "sync_iterations": 100,
+      "sync_mean_ms": 4.4694,
+      "sync_p50_ms": 4.4401,
+      "sync_p99_ms": 6.3823,
+      "mean_trt_ms": 3.4773,
+      "interop_overhead_ms": 0.5954,
+      "lut_nans": 0,
+      "lut_abs_mean": 0.6124,
+      "lut_abs_max": 1.0,
+      "grid_nans": 0,
+      "grid_abs_mean": 0.3645,
+      "grid_abs_max": 3.4258,
+      "res_nans": 0,
+      "res_abs_mean": 0.2799,
+      "res_abs_max": 1.0,
+      "passed": true
+    },
+    "v2_high": {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "arch": "v2",
+      "input_w": 768,
+      "input_h": 448,
+      "interop_mode": "cudaGraphicsD3D11RegisterResource",
+      "using_fence": false,
+      "batched_iterations": 200,
+      "batched_mean_ms": 5.685,
+      "sync_iterations": 100,
+      "sync_mean_ms": 6.01,
+      "sync_p50_ms": 5.9966,
+      "sync_p99_ms": 6.4645,
+      "mean_trt_ms": 4.9727,
+      "interop_overhead_ms": 0.7123,
+      "lut_nans": 0,
+      "lut_abs_mean": 0.6122,
+      "lut_abs_max": 1.0,
+      "grid_nans": 0,
+      "grid_abs_mean": 0.3724,
+      "grid_abs_max": 3.4336,
+      "res_nans": 0,
+      "res_abs_mean": 0.2808,
+      "res_abs_max": 1.0,
+      "passed": true
+    },
+    "v2_ultra": {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "arch": "v2",
+      "input_w": 960,
+      "input_h": 544,
+      "interop_mode": "cudaGraphicsD3D11RegisterResource",
+      "using_fence": false,
+      "batched_iterations": 200,
+      "batched_mean_ms": 8.4626,
+      "sync_iterations": 100,
+      "sync_mean_ms": 8.9476,
+      "sync_p50_ms": 8.9114,
+      "sync_p99_ms": 9.6511,
+      "mean_trt_ms": 7.7186,
+      "interop_overhead_ms": 0.744,
+      "lut_nans": 0,
+      "lut_abs_mean": 0.611,
+      "lut_abs_max": 1.0,
+      "grid_nans": 0,
+      "grid_abs_mean": 0.3888,
+      "grid_abs_max": 4.0742,
+      "res_nans": 0,
+      "res_abs_mean": 0.2862,
+      "res_abs_max": 1.0,
+      "passed": true
+    },
+    "v2_extreme": {
+      "adapter": "NVIDIA GeForce GTX 1650",
+      "arch": "v2",
+      "input_w": 1280,
+      "input_h": 736,
+      "interop_mode": "cudaGraphicsD3D11RegisterResource",
+      "using_fence": false,
+      "batched_iterations": 200,
+      "batched_mean_ms": 14.3939,
+      "sync_iterations": 100,
+      "sync_mean_ms": 14.8156,
+      "sync_p50_ms": 14.7875,
+      "sync_p99_ms": 15.2352,
+      "mean_trt_ms": 13.5013,
+      "interop_overhead_ms": 0.8926,
+      "lut_nans": 0,
+      "lut_abs_mean": 0.6119,
+      "lut_abs_max": 1.0,
+      "grid_nans": 0,
+      "grid_abs_mean": 0.3872,
+      "grid_abs_max": 4.6328,
+      "res_nans": 0,
+      "res_abs_mean": 0.2821,
+      "res_abs_max": 1.0,
+      "passed": true
+    }
+  },
+  "deployed_to_kcd1": true
+}

@@ -1,0 +1,40 @@
+{
+  "gate3_night_600": {
+    "sky_lap_v31_raw": 2.2091,
+    "sky_lap_legacy_rcas": 6.2141,
+    "sky_lap_v31_rcas": 2.2091,
+    "sky_lap_increase_pct": 0.0,
+    "legacy_sky_lap_increase_pct": 181.299,
+    "pass": true
+  },
+  "gate4_day_844": {
+    "far_houses_lap_raw": 18.4082,
+    "far_houses_lap_legacy_rcas": 38.687,
+    "far_houses_lap_v31_rcas": 29.7008,
+    "silhouette_3px_overshoot_l1_v31": 0.065892,
+    "silhouette_3px_overshoot_l1_legacy": 0.072076,
+    "silhouette_3px_overshoot_ratio_vs_legacy": 0.9142,
+    "tilted_fg_ground_unattenuated_pct": 94.045,
+    "pass": true
+  },
+  "gate5_oklab_gamut_clip": {
+    "day_844_oog_pixels": 22038,
+    "day_844_mean_hue_drift_rgb_deg": 5.1851,
+    "day_844_mean_hue_drift_oklab_deg": 0.00733,
+    "day_844_hue_drift_reduction_pct": 99.86,
+    "night_600_oog_pixels": 1663,
+    "night_600_mean_hue_drift_rgb_deg": 1.1603,
+    "night_600_mean_hue_drift_oklab_deg": 3.2e-05,
+    "night_600_hue_drift_reduction_pct": 100.0,
+    "synthetic_torch_max_hue_drift_deg": 0.000153,
+    "ingamut_max_abs_diff": 0.0,
+    "pass": true
+  },
+  "gate6_temporal_and_nodepth": {
+    "night_pan_600_601_flicker_l1_v31": 0.042976,
+    "night_pan_600_601_flicker_l1_legacy": 0.046125,
+    "u_has_depth_false_mask_depth_min": 1.0,
+    "u_has_depth_false_mask_depth_max": 1.0,
+    "pass": true
+  }
+}

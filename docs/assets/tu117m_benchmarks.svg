@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 590" width="1280" height="590" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1017"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="588" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="42" fill="#f8fafc" font-size="21" font-weight="700">ŽYREN NR (ZNR) on GTX 1650 Mobile (TU117M · 0 Tensor Cores) — Hardware &amp; 13-Scene Scorecard</text>
+  <text x="28" y="65" fill="#94a3b8" font-size="13.5">Zero-Copy DirectX 11 ↔ CUDA 13.3 · TensorRT 11.5.0.63 FP16 · CUDA Graph Replay · 0 NaNs Across All 13 Engines · 1920×1080</text>
+
+  <!-- LEFT PANEL -->
+  <rect x="24" y="84" width="634" height="482" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="42" y="112" fill="#f8fafc" font-size="15.5" font-weight="700">End-to-End DX11–CUDA Batched Latency (Lower = Faster)</text>
+  <text x="42" y="131" fill="#94a3b8" font-size="11.5">Scale: 0 to 23.0 ms · Dashed green line = 16.67 ms (60 FPS frame budget)</text>
+
+  <line x1="517.4" y1="148" x2="517.4" y2="514" stroke="#34d399" stroke-width="1.6" stroke-dasharray="5,4" opacity="0.85"/>
+  <text x="513" y="158" text-anchor="end" fill="#34d399" font-size="11.5" font-weight="700">16.67 ms (60 FPS)</text>
+
+  <text x="212" y="186" text-anchor="end" fill="#a7f3d0" font-size="12.5" font-weight="700">zyren_nr_v4 Balanced</text>
+  <rect x="224" y="170" width="99.3" height="23" rx="5" fill="#059669"/>
+  <rect x="224" y="170" width="85.0" height="23" rx="5" fill="#34d399"/>
+  <text x="331" y="186" fill="#a7f3d0" font-size="12" font-weight="700">5.64 ms (18.1 MB)</text>
+
+  <text x="212" y="224" text-anchor="end" fill="#f8fafc" font-size="13" font-weight="700">zyren_nr_v4 High (Flagship)</text>
+  <rect x="224" y="207" width="138.2" height="25" rx="5" fill="#047857" stroke="#6ee7b7" stroke-width="1.2"/>
+  <rect x="224" y="207" width="123.7" height="25" rx="5" fill="#10b981"/>
+  <text x="370" y="224" fill="#f8fafc" font-size="12.5" font-weight="700">7.85 ms (27.6 MB) ★</text>
+
+  <text x="212" y="262" text-anchor="end" fill="#a7f3d0" font-size="12.5" font-weight="600">zyren_nr_v4 Ultra</text>
+  <rect x="224" y="246" width="210.0" height="23" rx="5" fill="#059669"/>
+  <rect x="224" y="246" width="194.0" height="23" rx="5" fill="#34d399"/>
+  <text x="442" y="262" fill="#a7f3d0" font-size="12" font-weight="700">11.93 ms (41.6 MB)</text>
+
+  <text x="212" y="300" text-anchor="end" fill="#cbd5e1" font-size="12.5" font-weight="500">zyren_nr_v4 Extreme</text>
+  <rect x="224" y="284" width="375.3" height="23" rx="5" fill="#065f46"/>
+  <rect x="224" y="284" width="355.9" height="23" rx="5" fill="#10b981" opacity="0.78"/>
+  <text x="605" y="300" fill="#cbd5e1" font-size="11.5" font-weight="700">21.32 ms</text>
+
+  <line x1="42" y1="322" x2="640" y2="322" stroke="#30363d" stroke-width="1" stroke-dasharray="3,3"/>
+
+  <text x="212" y="350" text-anchor="end" fill="#bae6fd" font-size="12.5" font-weight="500">zyren_nr_v3 Balanced</text>
+  <rect x="224" y="334" width="72.0" height="22" rx="5" fill="#4f46e5"/>
+  <rect x="224" y="334" width="61.9" height="22" rx="5" fill="#38bdf8"/>
+  <text x="304" y="350" fill="#bae6fd" font-size="12" font-weight="600">4.09 ms (19.8 MB)</text>
+
+  <text x="212" y="386" text-anchor="end" fill="#e0f2fe" font-size="12.5" font-weight="700">zyren_nr_v3 High (Fast)</text>
+  <rect x="224" y="370" width="99.6" height="22" rx="5" fill="#4f46e5"/>
+  <rect x="224" y="370" width="86.8" height="22" rx="5" fill="#38bdf8"/>
+  <text x="332" y="386" fill="#e0f2fe" font-size="12" font-weight="700">5.66 ms (30.3 MB)</text>
+
+  <text x="212" y="422" text-anchor="end" fill="#bae6fd" font-size="12.5" font-weight="500">zyren_nr_v3 Ultra</text>
+  <rect x="224" y="406" width="148.1" height="22" rx="5" fill="#4f46e5"/>
+  <rect x="224" y="406" width="134.5" height="22" rx="5" fill="#38bdf8"/>
+  <text x="380" y="422" fill="#bae6fd" font-size="12" font-weight="600">8.41 ms (46.0 MB)</text>
+
+  <text x="212" y="458" text-anchor="end" fill="#bae6fd" font-size="12.5" font-weight="500">zyren_nr_v3 Extreme</text>
+  <rect x="224" y="442" width="252.0" height="22" rx="5" fill="#4f46e5"/>
+  <rect x="224" y="442" width="233.8" height="22" rx="5" fill="#38bdf8"/>
+  <text x="484" y="458" fill="#bae6fd" font-size="12" font-weight="600">14.32 ms (84.5 MB)</text>
+
+  <text x="212" y="494" text-anchor="end" fill="#94a3b8" font-size="12.5" font-weight="500">zyren_nr_v1 Legacy</text>
+  <rect x="224" y="478" width="80.1" height="22" rx="5" fill="#475569"/>
+  <rect x="224" y="478" width="70.1" height="22" rx="5" fill="#64748b"/>
+  <text x="312" y="494" fill="#94a3b8" font-size="12" font-weight="600">4.55 ms (15.3 MB)</text>
+
+  <rect x="42" y="532" width="12" height="12" rx="3" fill="#10b981"/>
+  <text x="60" y="543" fill="#a7f3d0" font-size="11.5" font-weight="600">zyren_nr_v4 (CUDA Graph)</text>
+  <rect x="228" y="532" width="12" height="12" rx="3" fill="#38bdf8"/>
+  <text x="246" y="543" fill="#bae6fd" font-size="11.5" font-weight="600">zyren_nr_v3 TRT FP16</text>
+  <rect x="394" y="532" width="12" height="12" rx="3" fill="#4f46e5"/>
+  <text x="412" y="543" fill="#94a3b8" font-size="11.5">DX11–CUDA Interop + Flow</text>
+
+  <!-- RIGHT TOP -->
+  <rect x="676" y="84" width="580" height="264" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="696" y="112" fill="#f8fafc" font-size="15.5" font-weight="700">13-Scene Live KCD1 Quality Audit (39 Captures: 9 Day · 3 Night · 1 Indoor)</text>
+  <text x="696" y="131" fill="#94a3b8" font-size="11.5">Direct comparison of Native Original vs. zyren_nr_v3 (V3.1) vs. zyren_nr_v4 (V4.3+ Flagship)</text>
+
+  <text x="696" y="162" fill="#e2e8f0" font-size="12.5" font-weight="700">Micro-Detail Sharpness (HF Laplacian) · zyren_nr_v4 Wins 11/13</text>
+  <rect x="696" y="170" width="168" height="14" rx="4" fill="#475569"/>
+  <text x="872" y="182" fill="#94a3b8" font-size="11">Orig 14.94</text>
+  <rect x="696" y="188" width="268" height="14" rx="4" fill="#38bdf8"/>
+  <text x="972" y="200" fill="#bae6fd" font-size="11">zyren_nr_v3: 23.83 (+59.5%)</text>
+  <rect x="696" y="206" width="299" height="15" rx="4" fill="#10b981"/>
+  <text x="1003" y="218" fill="#a7f3d0" font-size="11.5" font-weight="700">zyren_nr_v4: 26.58 (+77.9%) ★</text>
+
+  <text x="696" y="244" fill="#e2e8f0" font-size="12.5" font-weight="700">Local Contrast (16×16 Block RMS) · zyren_nr_v4 Wins 10/13</text>
+  <rect x="696" y="252" width="206" height="14" rx="4" fill="#475569"/>
+  <text x="910" y="264" fill="#94a3b8" font-size="11">Orig 12.17</text>
+  <rect x="696" y="270" width="253" height="14" rx="4" fill="#38bdf8"/>
+  <text x="957" y="282" fill="#bae6fd" font-size="11">zyren_nr_v3: 14.94 (+22.8%)</text>
+  <rect x="696" y="288" width="271" height="15" rx="4" fill="#10b981"/>
+  <text x="975" y="300" fill="#a7f3d0" font-size="11.5" font-weight="700">zyren_nr_v4: 15.99 (+31.4%) ★</text>
+
+  <rect x="696" y="314" width="540" height="24" rx="6" fill="#0d1117" stroke="#30363d"/>
+  <text x="966" y="330" text-anchor="middle" fill="#a7f3d0" font-size="11.5" font-weight="600">Day Dehaze (FarDCP): v4 Wins 8/9 (66.3 vs 67.6) · Day Gamut Clip: 0.12% vs 0.97% (8.1× Cleaner)</text>
+
+  <!-- RIGHT BOTTOM -->
+  <rect x="676" y="364" width="580" height="202" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+  <text x="696" y="392" fill="#f8fafc" font-size="15.5" font-weight="700">zyren_nr_v4 (V4.3+) Runtime Hardening &amp; Stability Telemetry</text>
+
+  <rect x="696" y="408" width="128" height="140" rx="10" fill="#0d1117" stroke="#34d399" stroke-width="1.4"/>
+  <text x="760" y="452" text-anchor="middle" fill="#34d399" font-size="25" font-weight="700">-88.1%</text>
+  <text x="760" y="478" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Flicker Cut</text>
+  <text x="760" y="497" text-anchor="middle" fill="#94a3b8" font-size="10.5">SVGF Warped EMA</text>
+  <text x="760" y="512" text-anchor="middle" fill="#94a3b8" font-size="10.5">+ 3×3 Clamp</text>
+  <text x="760" y="527" text-anchor="middle" fill="#94a3b8" font-size="10.5">+ SAD Cut Guard</text>
+
+  <rect x="834" y="408" width="128" height="140" rx="10" fill="#0d1117" stroke="#38bdf8" stroke-width="1.4"/>
+  <text x="898" y="452" text-anchor="middle" fill="#38bdf8" font-size="25" font-weight="700">8.1×</text>
+  <text x="898" y="478" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Cleaner Gamut</text>
+  <text x="898" y="497" text-anchor="middle" fill="#94a3b8" font-size="10.5">0.12% vs 0.97% Ch0</text>
+  <text x="898" y="512" text-anchor="middle" fill="#94a3b8" font-size="10.5">0.00% Indoor Clip</text>
+  <text x="898" y="527" text-anchor="middle" fill="#94a3b8" font-size="10.5">Exact Oklab Halley</text>
+
+  <rect x="972" y="408" width="128" height="140" rx="10" fill="#0d1117" stroke="#a78bfa" stroke-width="1.4"/>
+  <text x="1036" y="452" text-anchor="middle" fill="#a78bfa" font-size="25" font-weight="700">0.09 ms</text>
+  <text x="1036" y="478" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Census Flow</text>
+  <text x="1036" y="497" text-anchor="middle" fill="#94a3b8" font-size="10.5">5×5 __popc Pyramid</text>
+  <text x="1036" y="512" text-anchor="middle" fill="#94a3b8" font-size="10.5">Zero NVOFA Needed</text>
+  <text x="1036" y="527" text-anchor="middle" fill="#94a3b8" font-size="10.5">Native TU117 CUDA</text>
+
+  <rect x="1110" y="408" width="128" height="140" rx="10" fill="#0d1117" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="1174" y="452" text-anchor="middle" fill="#fbbf24" font-size="25" font-weight="700">0.000</text>
+  <text x="1174" y="478" text-anchor="middle" fill="#f8fafc" font-size="12" font-weight="700">Sky / Night Diff</text>
+  <text x="1174" y="497" text-anchor="middle" fill="#94a3b8" font-size="10.5">Coupled Koschmieder</text>
+  <text x="1174" y="512" text-anchor="middle" fill="#94a3b8" font-size="10.5">0%→50% Monotonic</text>
+  <text x="1174" y="527" text-anchor="middle" fill="#94a3b8" font-size="10.5">fxc /WX ≤12 temps</text>
+</svg>

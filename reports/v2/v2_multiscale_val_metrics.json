@@ -1,0 +1,68 @@
+{
+  "base_preset": "v2_c32_960",
+  "best_epoch": 47,
+  "best_score": -0.2470740004820763,
+  "val_count": 266,
+  "tiers": {
+    "balanced": {
+      "preset": "v2_c32_640",
+      "input_hw": [
+        352,
+        640
+      ],
+      "mean_psnr": 33.185,
+      "mean_ssim": 0.9467,
+      "mean_lpips": 0.10986,
+      "mean_dists": 0.08014,
+      "mean_mu_law": 0.02693,
+      "dark_mae_255": 1.719,
+      "fuse_max_diff": 8.344650268554688e-07,
+      "onnx_bytes": 7716670
+    },
+    "high": {
+      "preset": "v2_c32_768",
+      "input_hw": [
+        448,
+        768
+      ],
+      "mean_psnr": 33.018,
+      "mean_ssim": 0.946,
+      "mean_lpips": 0.10714,
+      "mean_dists": 0.07926,
+      "mean_mu_law": 0.02744,
+      "dark_mae_255": 1.82,
+      "fuse_max_diff": 7.301568984985352e-07,
+      "onnx_bytes": 7716670
+    },
+    "ultra": {
+      "preset": "v2_c32_960",
+      "input_hw": [
+        544,
+        960
+      ],
+      "mean_psnr": 32.955,
+      "mean_ssim": 0.946,
+      "mean_lpips": 0.10365,
+      "mean_dists": 0.07806,
+      "mean_mu_law": 0.02769,
+      "dark_mae_255": 1.868,
+      "fuse_max_diff": 1.0132789611816406e-06,
+      "onnx_bytes": 7716670
+    },
+    "extreme": {
+      "preset": "v2_c32_1280",
+      "input_hw": [
+        736,
+        1280
+      ],
+      "mean_psnr": 33.108,
+      "mean_ssim": 0.9471,
+      "mean_lpips": 0.10149,
+      "mean_dists": 0.07833,
+      "mean_mu_law": 0.02762,
+      "dark_mae_255": 1.854,
+      "fuse_max_diff": 1.1026859283447266e-06,
+      "onnx_bytes": 7716670
+    }
+  }
+}

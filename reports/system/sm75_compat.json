@@ -1,0 +1,19 @@
+{
+  "python_version": "3.12.7",
+  "nvcc_line": "Build cuda_13.3.r13.3/compiler.37862127_0",
+  "nvcc_compute_75": true,
+  "torch_version": "2.14.1+cu130",
+  "torch_cuda": "13.0",
+  "gpu_name": "NVIDIA GeForce GTX 1650",
+  "compute_capability": "sm_75",
+  "tensorrt_version": "11.5.0.63",
+  "smoke_mae": 0.00016055448213592172,
+  "smoke_max_abs_diff": 0.001953125,
+  "nvidia_smi": {
+    "sm_clock_mhz": 300.0,
+    "temp_c": 44.5,
+    "power_w": 3.87,
+    "memory_used_mib": 1419.0
+  },
+  "passed": true
+}

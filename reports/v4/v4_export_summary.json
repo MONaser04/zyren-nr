@@ -1,0 +1,38 @@
+{
+  "balanced": {
+    "preset": "v4_balanced",
+    "mode": "fp16",
+    "opset": 21,
+    "output_path": "weights\\onnx\\zyren_v4_balanced.onnx",
+    "bytes": 13582912,
+    "clipped_layers": 0,
+    "qdq_nodes": 0
+  },
+  "high": {
+    "preset": "v4_high",
+    "mode": "fp16",
+    "opset": 21,
+    "output_path": "weights\\onnx\\zyren_v4_high.onnx",
+    "bytes": 13612608,
+    "clipped_layers": 0,
+    "qdq_nodes": 0
+  },
+  "ultra": {
+    "preset": "v4_ultra",
+    "mode": "fp16",
+    "opset": 21,
+    "output_path": "weights\\onnx\\zyren_v4_ultra.onnx",
+    "bytes": 13657154,
+    "clipped_layers": 0,
+    "qdq_nodes": 0
+  },
+  "extreme": {
+    "preset": "v4_extreme",
+    "mode": "fp16",
+    "opset": 21,
+    "output_path": "weights\\onnx\\zyren_v4_extreme.onnx",
+    "bytes": 13762114,
+    "clipped_layers": 0,
+    "qdq_nodes": 0
+  }
+}

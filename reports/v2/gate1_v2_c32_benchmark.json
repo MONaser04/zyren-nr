@@ -1,0 +1,232 @@
+{
+  "results": [
+    {
+      "preset": "v2_c32_640",
+      "arch": "v2",
+      "params": 3833822,
+      "gflops": 13.056,
+      "budget_mean_ms": 5.0,
+      "budget_p99_ms": 5.8,
+      "engine_file_mb": 44.538,
+      "trt_device_mem_mb": 21.351,
+      "smi_vram_before_mib": 57.0,
+      "smi_vram_end_mib": 179.0,
+      "smi_vram_delta_mib": 122.0,
+      "vram_delta_mb": 122.0,
+      "analytical_runtime_mb": 68.56,
+      "torch_alloc_delta_mb": 2.67,
+      "iterations": 7652,
+      "duration_sec": 32.72,
+      "mean_ms": 3.573,
+      "p50_ms": 3.568,
+      "p95_ms": 3.632,
+      "p99_ms": 3.675,
+      "min_ms": 3.43,
+      "max_ms": 5.853,
+      "equiv_fps": 279.9,
+      "warm_sm_clock_mhz": 1755.0,
+      "warm_temp_c": 65.8,
+      "warm_power_w": 49.74,
+      "mid_smi_samples": [
+        {
+          "sm_clock_mhz": 1755.0,
+          "temp_c": 63.7,
+          "power_w": 49.86,
+          "memory_used_mib": 179.0
+        },
+        {
+          "sm_clock_mhz": 1755.0,
+          "temp_c": 65.8,
+          "power_w": 49.74,
+          "memory_used_mib": 179.0
+        }
+      ],
+      "end_smi": {
+        "sm_clock_mhz": 1770.0,
+        "temp_c": 65.9,
+        "power_w": 50.13,
+        "memory_used_mib": 179.0
+      },
+      "parity": {
+        "lut_mae": 1.5966375940479338e-05,
+        "lut_max_diff": 9.632110595703125e-05,
+        "grid_mae": 5.395488551585004e-05,
+        "grid_max_diff": 0.0004895925521850586,
+        "res_mae": 3.872809429594781e-06,
+        "res_max_diff": 3.0537135899066925e-05
+      },
+      "gate1_passed": true
+    },
+    {
+      "preset": "v2_c32_768",
+      "arch": "v2",
+      "params": 3833822,
+      "gflops": 19.94,
+      "budget_mean_ms": 6.5,
+      "budget_p99_ms": 7.2,
+      "engine_file_mb": 63.44,
+      "trt_device_mem_mb": 33.387,
+      "smi_vram_before_mib": 105.0,
+      "smi_vram_end_mib": 237.0,
+      "smi_vram_delta_mib": 132.0,
+      "vram_delta_mb": 132.0,
+      "analytical_runtime_mb": 100.89,
+      "torch_alloc_delta_mb": 4.08,
+      "iterations": 5150,
+      "duration_sec": 30.54,
+      "mean_ms": 5.282,
+      "p50_ms": 5.153,
+      "p95_ms": 5.248,
+      "p99_ms": 6.863,
+      "min_ms": 4.814,
+      "max_ms": 168.774,
+      "equiv_fps": 189.3,
+      "warm_sm_clock_mhz": 1770.0,
+      "warm_temp_c": 66.8,
+      "warm_power_w": 49.73,
+      "mid_smi_samples": [
+        {
+          "sm_clock_mhz": 1770.0,
+          "temp_c": 65.9,
+          "power_w": 45.57,
+          "memory_used_mib": 237.0
+        },
+        {
+          "sm_clock_mhz": 1770.0,
+          "temp_c": 66.8,
+          "power_w": 49.73,
+          "memory_used_mib": 237.0
+        }
+      ],
+      "end_smi": {
+        "sm_clock_mhz": 1740.0,
+        "temp_c": 67.3,
+        "power_w": 46.67,
+        "memory_used_mib": 237.0
+      },
+      "parity": {
+        "lut_mae": 1.5966390492394567e-05,
+        "lut_max_diff": 9.632110595703125e-05,
+        "grid_mae": 5.4573945817537606e-05,
+        "grid_max_diff": 0.0004943609237670898,
+        "res_mae": 3.879695213981904e-06,
+        "res_max_diff": 3.478582948446274e-05
+      },
+      "gate1_passed": true
+    },
+    {
+      "preset": "v2_c32_960",
+      "arch": "v2",
+      "params": 3833822,
+      "gflops": 30.266,
+      "budget_mean_ms": 8.8,
+      "budget_p99_ms": 9.8,
+      "engine_file_mb": 90.625,
+      "trt_device_mem_mb": 46.739,
+      "smi_vram_before_mib": 105.0,
+      "smi_vram_end_mib": 247.0,
+      "smi_vram_delta_mib": 146.0,
+      "vram_delta_mb": 146.0,
+      "analytical_runtime_mb": 143.51,
+      "torch_alloc_delta_mb": 6.15,
+      "iterations": 3661,
+      "duration_sec": 30.57,
+      "mean_ms": 7.791,
+      "p50_ms": 7.778,
+      "p95_ms": 7.88,
+      "p99_ms": 8.007,
+      "min_ms": 7.338,
+      "max_ms": 12.334,
+      "equiv_fps": 128.4,
+      "warm_sm_clock_mhz": 1740.0,
+      "warm_temp_c": 65.6,
+      "warm_power_w": 45.55,
+      "mid_smi_samples": [
+        {
+          "sm_clock_mhz": 1740.0,
+          "temp_c": 63.7,
+          "power_w": 40.08,
+          "memory_used_mib": 251.0
+        },
+        {
+          "sm_clock_mhz": 1740.0,
+          "temp_c": 65.6,
+          "power_w": 45.55,
+          "memory_used_mib": 251.0
+        }
+      ],
+      "end_smi": {
+        "sm_clock_mhz": 1755.0,
+        "temp_c": 66.0,
+        "power_w": 42.42,
+        "memory_used_mib": 247.0
+      },
+      "parity": {
+        "lut_mae": 1.5966317732818425e-05,
+        "lut_max_diff": 9.632110595703125e-05,
+        "grid_mae": 5.578433410846628e-05,
+        "grid_max_diff": 0.0004999637603759766,
+        "res_mae": 4.655827069655061e-06,
+        "res_max_diff": 4.890933632850647e-05
+      },
+      "gate1_passed": true
+    },
+    {
+      "preset": "v2_c32_1280",
+      "arch": "v2",
+      "params": 3833822,
+      "gflops": 54.597,
+      "budget_mean_ms": 17.0,
+      "budget_p99_ms": 19.0,
+      "engine_file_mb": 155.049,
+      "trt_device_mem_mb": 86.7,
+      "smi_vram_before_mib": 103.0,
+      "smi_vram_end_mib": 405.0,
+      "smi_vram_delta_mib": 302.0,
+      "vram_delta_mb": 302.0,
+      "analytical_runtime_mb": 252.81,
+      "torch_alloc_delta_mb": 11.06,
+      "iterations": 2132,
+      "duration_sec": 30.7,
+      "mean_ms": 13.518,
+      "p50_ms": 13.477,
+      "p95_ms": 13.68,
+      "p99_ms": 13.97,
+      "min_ms": 12.561,
+      "max_ms": 44.132,
+      "equiv_fps": 74.0,
+      "warm_sm_clock_mhz": 1755.0,
+      "warm_temp_c": 65.1,
+      "warm_power_w": 49.68,
+      "mid_smi_samples": [
+        {
+          "sm_clock_mhz": 1740.0,
+          "temp_c": 62.0,
+          "power_w": 50.2,
+          "memory_used_mib": 405.0
+        },
+        {
+          "sm_clock_mhz": 1755.0,
+          "temp_c": 65.1,
+          "power_w": 49.68,
+          "memory_used_mib": 405.0
+        }
+      ],
+      "end_smi": {
+        "sm_clock_mhz": 1740.0,
+        "temp_c": 65.4,
+        "power_w": 46.65,
+        "memory_used_mib": 405.0
+      },
+      "parity": {
+        "lut_mae": 1.5966363207553513e-05,
+        "lut_max_diff": 9.632110595703125e-05,
+        "grid_mae": 5.616862836177461e-05,
+        "grid_max_diff": 0.0005021095275878906,
+        "res_mae": 4.666498625738313e-06,
+        "res_max_diff": 5.329865962266922e-05
+      },
+      "gate1_passed": true
+    }
+  ]
+}

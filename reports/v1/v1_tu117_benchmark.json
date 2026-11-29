@@ -1,0 +1,47 @@
+{
+  "preset": "rich_c40",
+  "params": 679372,
+  "gflops": 10.955,
+  "engine_file_mb": 11.984,
+  "trt_device_mem_mb": 15.253,
+  "smi_vram_before_mib": 1217.0,
+  "smi_vram_end_mib": 1281.0,
+  "smi_vram_delta_mib": 64.0,
+  "vram_delta_mb": 64.0,
+  "analytical_runtime_mb": 29.13,
+  "torch_alloc_delta_mb": 1.89,
+  "iterations": 9828,
+  "duration_sec": 62.26,
+  "mean_ms": 5.533,
+  "p50_ms": 4.075,
+  "p95_ms": 10.496,
+  "p99_ms": 13.917,
+  "min_ms": 3.777,
+  "max_ms": 39.559,
+  "equiv_fps": 180.7,
+  "warm_sm_clock_mhz": 1785.0,
+  "warm_temp_c": 71.0,
+  "warm_power_w": 33.23,
+  "mid_smi_samples": [
+    {
+      "sm_clock_mhz": 1770.0,
+      "temp_c": 69.8,
+      "power_w": 49.39,
+      "memory_used_mib": 1281.0
+    },
+    {
+      "sm_clock_mhz": 1785.0,
+      "temp_c": 71.0,
+      "power_w": 33.23,
+      "memory_used_mib": 1281.0
+    }
+  ],
+  "end_smi": {
+    "sm_clock_mhz": 1770.0,
+    "temp_c": 72.3,
+    "power_w": 49.73,
+    "memory_used_mib": 1281.0
+  },
+  "parity": {},
+  "gate1_passed": false
+}

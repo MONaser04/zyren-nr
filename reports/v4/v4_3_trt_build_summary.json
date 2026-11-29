@@ -1,0 +1,38 @@
+{
+  "balanced": {
+    "onnx_path": "weights\\onnx\\zyren_v4_balanced.onnx",
+    "engine_path": "weights\\zyren_v4_balanced_fp16.engine",
+    "fp16": true,
+    "build_seconds": 374.68,
+    "engine_file_mb": 60.011,
+    "trt_device_mem_mb": 18.062,
+    "elapsed_s": 385.56
+  },
+  "high": {
+    "onnx_path": "weights\\onnx\\zyren_v4_high.onnx",
+    "engine_path": "weights\\zyren_v4_high_fp16.engine",
+    "fp16": true,
+    "build_seconds": 348.76,
+    "engine_file_mb": 82.291,
+    "trt_device_mem_mb": 27.584,
+    "elapsed_s": 350.24
+  },
+  "ultra": {
+    "onnx_path": "weights\\onnx\\zyren_v4_ultra.onnx",
+    "engine_path": "weights\\zyren_v4_ultra_fp16.engine",
+    "fp16": true,
+    "build_seconds": 341.65,
+    "engine_file_mb": 114.676,
+    "trt_device_mem_mb": 41.557,
+    "elapsed_s": 343.98
+  },
+  "extreme": {
+    "onnx_path": "weights\\onnx\\zyren_v4_extreme.onnx",
+    "engine_path": "weights\\zyren_v4_extreme_fp16.engine",
+    "fp16": true,
+    "build_seconds": 382.09,
+    "engine_file_mb": 189.189,
+    "trt_device_mem_mb": 97.987,
+    "elapsed_s": 385.26
+  }
+}

@@ -1,0 +1,35 @@
+ALL RIGHTS RESERVED — RESEARCH SHOWCASE & PROPRIETARY CORE NOTICE
+
+Copyright (c) 2026 ŽYREN FRAME / Mohamed Abouzaid. All Rights Reserved.
+
+1. Scope of This Public Repository
+   This repository is a public engineering showcase, technical documentation
+   archive, hardware benchmark telemetry collection, and public diagnostic
+   interface for ŽYREN NR (ZNR). The core neural network architectures
+   (zyren_nr_v1..v4), loss stacks, training recipes, CUDA kernels, DirectX 11
+   interop runtime, and HLSL composite shaders are proprietary and maintained
+   exclusively in a private repository.
+
+2. Permitted Personal Inspection & Diagnostic Use
+   You may view this repository, read its documentation and benchmark reports,
+   and run the standalone hardware compatibility script located in
+   public_sdk/check_sm75_compat.py solely for personal, non-commercial
+   evaluation and educational review.
+
+3. Prohibited Uses
+   Without prior express written permission from the copyright holder, you may
+   NOT:
+   - Copy, redistribute, sublicense, sell, or commercially exploit any original
+     documentation, vector diagrams (*.svg), telemetry reports, public SDK
+     headers, or scripts from this repository.
+   - Scrape, harvest, or use any materials in this repository to train or
+     fine-tune commercial AI/ML models or build competing products.
+
+4. Third-Party Media Carve-Out
+   Gameplay comparison screenshots in docs/assets/*.jpg remain the exclusive
+   intellectual property of Warhorse Studios s.r.o. / PLAION GmbH and are
+   subject to the notices in THIRD_PARTY_NOTICES.md.
+
+5. Inquiries
+   For technical evaluation access under NDA, licensing, or collaboration
+   inquiries, contact ŽYREN FRAME / Mohamed Abouzaid directly.

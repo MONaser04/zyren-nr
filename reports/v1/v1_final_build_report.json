@@ -1,0 +1,183 @@
+{
+  "project": "ŽYREN NR — zyren_nr_v1 (DX11 Benchmark on GTX 1650 Mobile)",
+  "preset": "rich_c40",
+  "downloaded_artifacts": {
+    "zyren_v1.onnx": {
+      "path": "weights\\zyren_v1.onnx",
+      "bytes": 1373725
+    },
+    "zyren_v1_best.pt": {
+      "path": "weights\\zyren_v1_best.pt",
+      "bytes": 11023507
+    },
+    "val_metrics.json": {
+      "path": "reports\\val_metrics.json",
+      "bytes": 136
+    },
+    "val_comparison_grid.png": {
+      "path": "reports\\val_comparison_grid.png",
+      "bytes": 2620083
+    },
+    "train_history.json": {
+      "path": "reports\\train_history.json",
+      "bytes": 10137
+    }
+  },
+  "val_metrics": {
+    "preset": "rich_c40",
+    "best_epoch": 36,
+    "val_count": 266,
+    "mean_psnr": 33.45,
+    "mean_ssim": 0.9477,
+    "mean_lpips": 0.10812
+  },
+  "engine": {
+    "path": "weights\\zyren_v1_fp16.engine",
+    "bytes": 12565796,
+    "sha256": "91352E501DAC7F5BCF5671766B9BB4931AE10ECAFF0FE7A30BD9649457A0B288",
+    "deployed_path": "<game_bin_dir>\\zyren_v1_fp16.engine",
+    "deployed_sha256_match": true
+  },
+  "trained_trt_fp16_parity": {
+    "checkpoint": "weights\\zyren_v1_best.pt",
+    "engine": "weights\\zyren_v1_fp16.engine",
+    "input_image": "test_shader\\000251_original.png",
+    "grid_mae": 0.00016439915634691715,
+    "grid_max_diff": 0.004106640815734863,
+    "res_mae": 0.00012839144619647413,
+    "res_max_diff": 0.0019488297402858734,
+    "all_finite": true,
+    "parity_passed": true
+  },
+  "benchmark_report": {
+    "preset": "rich_c40",
+    "params": 679372,
+    "gflops": 10.955,
+    "engine_file_mb": 11.984,
+    "trt_device_mem_mb": 15.253,
+    "smi_vram_before_mib": 1217.0,
+    "smi_vram_end_mib": 1281.0,
+    "smi_vram_delta_mib": 64.0,
+    "vram_delta_mb": 64.0,
+    "analytical_runtime_mb": 29.13,
+    "torch_alloc_delta_mb": 1.89,
+    "iterations": 9828,
+    "duration_sec": 62.26,
+    "mean_ms": 5.533,
+    "p50_ms": 4.075,
+    "p95_ms": 10.496,
+    "p99_ms": 13.917,
+    "min_ms": 3.777,
+    "max_ms": 39.559,
+    "equiv_fps": 180.7,
+    "warm_sm_clock_mhz": 1785.0,
+    "warm_temp_c": 71.0,
+    "warm_power_w": 33.23,
+    "mid_smi_samples": [
+      {
+        "sm_clock_mhz": 1770.0,
+        "temp_c": 69.8,
+        "power_w": 49.39,
+        "memory_used_mib": 1281.0
+      },
+      {
+        "sm_clock_mhz": 1785.0,
+        "temp_c": 71.0,
+        "power_w": 33.23,
+        "memory_used_mib": 1281.0
+      }
+    ],
+    "end_smi": {
+      "sm_clock_mhz": 1770.0,
+      "temp_c": 72.3,
+      "power_w": 49.73,
+      "memory_used_mib": 1281.0
+    },
+    "parity": {},
+    "gate1_passed": false
+  },
+  "gate1_uncontended_reference": {
+    "preset": "rich_c40",
+    "params": 679372,
+    "gflops": 10.955,
+    "engine_file_mb": 12.998,
+    "trt_device_mem_mb": 16.234,
+    "smi_vram_before_mib": 1169.0,
+    "smi_vram_end_mib": 1221.0,
+    "smi_vram_delta_mib": 52.0,
+    "vram_delta_mb": 52.0,
+    "analytical_runtime_mb": 31.12,
+    "torch_alloc_delta_mb": 1.89,
+    "iterations": 16740,
+    "duration_sec": 60.41,
+    "mean_ms": 3.28,
+    "p50_ms": 3.275,
+    "p95_ms": 3.318,
+    "p99_ms": 3.356,
+    "min_ms": 3.154,
+    "max_ms": 6.435,
+    "equiv_fps": 304.9,
+    "warm_sm_clock_mhz": 1770.0,
+    "warm_temp_c": 64.4,
+    "warm_power_w": 49.82,
+    "mid_smi_samples": [
+      {
+        "sm_clock_mhz": 1755.0,
+        "temp_c": 63.4,
+        "power_w": 40.22,
+        "memory_used_mib": 1221.0
+      },
+      {
+        "sm_clock_mhz": 1770.0,
+        "temp_c": 64.4,
+        "power_w": 49.82,
+        "memory_used_mib": 1221.0
+      }
+    ],
+    "end_smi": {
+      "sm_clock_mhz": 1755.0,
+      "temp_c": 64.9,
+      "power_w": 49.19,
+      "memory_used_mib": 1221.0
+    },
+    "parity": {
+      "grid_mae": 5.183617031434551e-05,
+      "grid_max_diff": 0.0005042552947998047,
+      "res_mae": 3.029538220289396e-06,
+      "res_max_diff": 1.9145198166370392e-05
+    },
+    "gate1_passed": true
+  },
+  "d3d11_interop_report": {
+    "adapter": "NVIDIA GeForce GTX 1650",
+    "interop_mode": "cudaGraphicsD3D11RegisterResource",
+    "using_fence": false,
+    "batched_iterations": 200,
+    "batched_mean_ms": 6.2851,
+    "sync_iterations": 100,
+    "sync_mean_ms": 6.6754,
+    "sync_p50_ms": 6.581,
+    "sync_p99_ms": 8.4306,
+    "mean_trt_ms": 5.6933,
+    "interop_overhead_ms": 0.5918,
+    "grid_nans": 0,
+    "grid_abs_mean": 0.3921,
+    "grid_abs_max": 4.5859,
+    "res_nans": 0,
+    "res_abs_mean": 0.275,
+    "res_abs_max": 1.0,
+    "passed": false
+  },
+  "live_kcd1_telemetry_observed": {
+    "trt_ms": 3.15,
+    "cuda_trt_total_ms": 3.25,
+    "resolution": "1920x1080",
+    "gpu": "NVIDIA GeForce GTX 1650 Mobile"
+  },
+  "pytest_summary": {
+    "passed": 12,
+    "failed": 0
+  },
+  "gpu_contention_during_postbuild_timing": "Active background 3D applications contended with WDDM scheduling during post-build timing, elevating tail latency above idle Gate 1 (3.28 ms) and live KCD1 ReShade telemetry (3.15 ms TRT / 3.25 ms total). All outputs remain 0 NaNs / parity_passed=True.",
+  "deployed_to_kcd1": true
+}
