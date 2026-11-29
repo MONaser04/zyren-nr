@@ -24,6 +24,13 @@
 <p align="center">
   <sub><b>Live 1080p DirectX® 11 Neural Rendering on GTX 1650 Mobile (<code>TU117M</code>, 0 Tensor Cores):</b> Native game frame (left) vs. <b>ŽYREN NR <code>zyren_nr_v4</code> Flagship</b> (right — <code>8-ch</code> RGB + Depth + 5-Tap FP32 Normals + CurvAO, <code>7.85 ms</code> DX11 Total, Fixed-Shape <code>CUDA Graph</code>, <code>-88.1%</code> SVGF Temporal Flicker Cut, Coupled Koschmieder Dehazing, Exact <code>Oklab</code> Gamut Clip &amp; Depth-Guarded <code>sRGB</code> RCAS).</sub>
 </p>
+</p>
+
+### Live 30-Second Real-Time Capture (1080p · GTX 1650 Mobile)
+
+https://github.com/user-attachments/assets/5911bd33-b661-465d-98c9-12df0cb3a237
+
+
 
 > [!TIP]
 > **Explore the Live Interactive Showcase on ŽYREN FRAME:** **[zyrenframe.com/systems/zyren-nr/](https://zyrenframe.com/systems/zyren-nr/)**  
