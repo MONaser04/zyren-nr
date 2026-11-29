@@ -2,6 +2,7 @@
 
 **Real-Time Depth- & Geometry-Guided Neural Rendering Pipeline for DirectX® 11**
 
+[![Live Interactive Showcase](https://img.shields.io/badge/Interactive%20Showcase-zyrenframe.com%2Fsystems%2Fzyren--nr-6366F1?style=flat-square&logo=cloudflare&logoColor=white)](https://zyrenframe.com/systems/zyren-nr/)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-374151?style=flat-square)](./LICENSE)
 [![Repository Type](https://img.shields.io/badge/Core-Private%20%7C%20Public%20Showcase-6B4FBB?style=flat-square)](#repository-scope-and-proprietary-core)
 [![Graphics API](https://img.shields.io/badge/API-DirectX%2011%20Zero--Copy-2E8B57?style=flat-square)](#technical-architecture-overview)
@@ -16,11 +17,17 @@
 > - **Zero proprietary binaries, zero SDK runtime DLLs, zero pre-trained weights, and zero game installation files** are distributed here. Gameplay comparison screenshots in `docs/assets/*.jpg` remain the property of **Warhorse Studios s.r.o. / PLAION GmbH** and are presented strictly for non-commercial technical evaluation. See [Legal Notice, Trademarks, and Licensing](#legal-notice-trademarks-and-licensing).
 
 <p align="center">
-  <img src="./docs/assets/hero_znr_v43_showcase.jpg" alt="ŽYREN NR (zyren_nr_v4) Flagship Diagonal Split-Screen Comparison (1080p)" width="100%"/>
+  <a href="https://zyrenframe.com/systems/zyren-nr/">
+    <img src="./docs/assets/hero_znr_v43_showcase.jpg" alt="ŽYREN NR (zyren_nr_v4) Flagship Diagonal Split-Screen Comparison (1080p)" width="100%"/>
+  </a>
 </p>
 <p align="center">
   <sub><b>Live 1080p DirectX® 11 Neural Rendering on GTX 1650 Mobile (<code>TU117M</code>, 0 Tensor Cores):</b> Native game frame (left) vs. <b>ŽYREN NR <code>zyren_nr_v4</code> Flagship</b> (right — <code>8-ch</code> RGB + Depth + 5-Tap FP32 Normals + CurvAO, <code>7.85 ms</code> DX11 Total, Fixed-Shape <code>CUDA Graph</code>, <code>-88.1%</code> SVGF Temporal Flicker Cut, Coupled Koschmieder Dehazing, Exact <code>Oklab</code> Gamut Clip &amp; Depth-Guarded <code>sRGB</code> RCAS).</sub>
 </p>
+
+> [!TIP]
+> **Explore the Live Interactive Showcase on ŽYREN FRAME:** **[zyrenframe.com/systems/zyren-nr/](https://zyrenframe.com/systems/zyren-nr/)**  
+> Drag the full-resolution **`1080p` Before/After Comparison Slider** across `5` live scenes (`Day`, `1:1 Detail`, `Dehaze`, `Night GI`, `Indoor`), toggle between **`Native Original`** and **`zyren_nr_v3`** against **`zyren_nr_v4`**, and inspect the interactive **GTX 1650 Mobile (`TU117M`) Latency & VRAM Deck**.
 
 ---
 
@@ -204,7 +211,7 @@ python public_sdk/check_sm75_compat.py
 
 ### Technical Evaluation & NDA Inquiries
 
-The complete **ŽYREN NR** private core (`zyren_nr_v1..v4` PyTorch architectures, multi-domain loss stack, `C++17 / CUDA 13` ReShade add-on, `5×5 Census` + `SVGF` kernels, `6-pass` HLSL composite shader, and `48/48` verification suite) is maintained privately by **ŽYREN FRAME / Mohamed Abouzaid** and sealed with an independent cryptographic SHA-256 manifest. Technical recruiters, engineering teams, or partners interested in reviewing the private core under NDA or discussing licensing may submit an inquiry via **[GitHub Issues](https://github.com/MONaser04/zyren-nr/issues/new/choose)**.
+The complete **ŽYREN NR** private core (`zyren_nr_v1..v4` PyTorch architectures, multi-domain loss stack, `C++17 / CUDA 13` ReShade add-on, `5×5 Census` + `SVGF` kernels, `6-pass` HLSL composite shader, and `48/48` verification suite) is maintained privately by **ŽYREN FRAME / Mohamed Abouzaid** and sealed with an independent cryptographic SHA-256 manifest. Technical recruiters, engineering teams, or partners interested in reviewing the private core under NDA or discussing licensing may visit **[zyrenframe.com/systems/zyren-nr/](https://zyrenframe.com/systems/zyren-nr/)**, write to **`contact@zyrenframe.com`**, or submit an inquiry via **[GitHub Issues](https://github.com/MONaser04/zyren-nr/issues/new/choose)**.
 
 ---
 
